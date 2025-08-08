@@ -1,0 +1,77 @@
+.improving {
+  color: #0083bc;
+}
+.improvingTheEconomy {
+  margin: 0;
+}
+.atATime {
+  color: #fff;
+}
+.improvingTheEconomyContainer {
+  align-self: stretch;
+  position: relative;
+  line-height: 55px;
+}
+.inetHelpsYour {
+  align-self: stretch;
+  position: relative;
+  font-size: 1.5rem;
+}
+.vectorIcon1 {
+  width: 25px;
+  position: relative;
+  max-height: 100%;
+}
+.explore {
+  border-radius: 20px;
+  background-color: #021c27;
+  border: 1px solid rgba(255, 255, 255, 0.53);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 20px;
+  gap: 10px;
+  font-weight: 600;
+  text-align: center;
+  font-size: 1.2rem;
+  transition: all 0.3s ease;
+}
+
+.explore:hover {
+  transform: scale(1.05);
+  box-shadow: 0px 0px 10px rgba(162, 162, 162, 0.249);
+  background-color: rgba(255, 255, 255, 0.021);
+}
+
+.text {
+  width: 700px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 1.2rem;
+}
+.hero {
+  align-self: stretch;
+  height: 650px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  text-align: right;
+  font-size: 3.5rem;
+}
+
+.imagenient1Icon {
+  width: 500px;
+  position: relative;
+  max-height: 100%;
+  object-fit: cover;
+  filter: drop-shadow(0px 10px 25px rgba(118, 118, 118, 0.278));
+  transition: all 0.3s ease;
+}
+
+.imagenient1Icon:hover {
+  filter: drop-shadow(0px 10px 25px rgba(162, 162, 162, 0.448));
+}

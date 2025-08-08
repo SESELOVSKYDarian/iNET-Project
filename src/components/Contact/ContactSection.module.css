@@ -1,0 +1,138 @@
+.mailIcon {
+  width: 48px;
+  position: relative;
+  max-height: 100%;
+}
+.mailParent {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+}
+.name {
+  align-self: stretch;
+  position: relative;
+  font-weight: 500;
+}
+.nameWrapper {
+  align-self: stretch;
+  border-radius: 30px;
+  background-color: #021c27;
+  border: 1px solid #fff;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 10px 30px;
+  text-align: center;
+  font-size: 30px;
+}
+.nameParent {
+  width: 450px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 13px;
+}
+.frameContainer {
+  align-self: stretch;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 49px;
+}
+.emailParent {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 13px;
+}
+.dropIcon {
+  width: 18px;
+  position: relative;
+  max-height: 100%;
+}
+.dropParent {
+  align-self: stretch;
+  border-radius: 30px;
+  background-color: #021c27;
+  border: 1px solid #fff;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 10px 30px;
+  gap: 20px;
+  text-align: center;
+  font-size: 30px;
+}
+.frameDiv {
+  align-self: stretch;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 47px;
+}
+.writeUsWrapper {
+  align-self: stretch;
+  border-radius: 30px;
+  background-color: #021c27;
+  border: 1px solid #fff;
+  box-sizing: border-box;
+  height: 202px;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 25px 30px;
+  text-align: center;
+  font-size: 30px;
+}
+.send {
+  border-radius: 20px;
+  background-color: #021c27;
+  border: 1px solid rgba(255, 255, 255, 0.53);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 20px;
+  gap: 25px;
+  text-align: center;
+  color: #fff;
+}
+.frameGroup {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 30px;
+  text-align: left;
+  font-size: 35px;
+  color: #b3b3b3;
+}
+.mailUs {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 20px;
+  font-size: 50px;
+}
+.letsTalk {
+  width: 949px;
+  height: 1052px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+}

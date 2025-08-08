@@ -1,0 +1,143 @@
+.developersWrapper {
+  width: 250px;
+  border-radius: 125px;
+  background: linear-gradient(
+    180deg,
+    rgba(2, 97, 134, 0.4),
+    rgba(16, 74, 96, 0.53) 47.6%,
+    rgba(2, 25, 34, 0.47)
+  );
+  border: 1px solid rgba(169, 169, 169, 0.68);
+  box-sizing: border-box;
+  height: 250px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 100px 30px;
+}
+.writersDesignersContainer {
+  position: relative;
+  line-height: 40px;
+  font-weight: 600;
+}
+.writersDesignersWrapper {
+  width: 250px;
+  border-radius: 125px;
+  background: linear-gradient(
+    180deg,
+    rgba(2, 97, 134, 0.4),
+    rgba(16, 74, 96, 0.53) 47.6%,
+    rgba(2, 25, 34, 0.47)
+  );
+  border: 1px solid rgba(169, 169, 169, 0.68);
+  box-sizing: border-box;
+  height: 250px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 85px 40px;
+}
+.computerTechniciansWrapper {
+  width: 250px;
+  border-radius: 125px;
+  background: linear-gradient(
+    180deg,
+    rgba(2, 97, 134, 0.4),
+    rgba(16, 74, 96, 0.53) 47.6%,
+    rgba(2, 25, 34, 0.47)
+  );
+  border: 1px solid rgba(169, 169, 169, 0.68);
+  box-sizing: border-box;
+  height: 250px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 85px 24px;
+}
+.frameParent {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 50px;
+}
+.meetTheTeamContainer {
+  align-self: stretch;
+  position: relative;
+  line-height: 85px;
+  background: linear-gradient(
+    180deg,
+    #fff 32.69%,
+    rgba(159, 159, 159, 0.79) 82.69%,
+    rgba(33, 33, 33, 0)
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.personIcon {
+  width: 26px;
+  position: relative;
+  max-height: 100%;
+}
+.meetTheTeam2 {
+  border-radius: 20px;
+  background-color: #021c27;
+  border: 1px solid rgba(255, 255, 255, 0.53);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 20px;
+  gap: 25px;
+}
+.joinTheTeam {
+  border-radius: 20px;
+  background: linear-gradient(
+    180deg,
+    #00121a 0.96%,
+    #0a2732 11.54%,
+    #005070 22.6%,
+    rgba(0, 50, 70, 0.76) 35.58%,
+    #00384f 62.02%,
+    #00121a 88.46%
+  );
+  border: 1px solid rgba(255, 255, 255, 0.53);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 20px;
+  gap: 25px;
+}
+.buttons {
+  align-self: stretch;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 120px;
+  text-align: center;
+  font-size: 35px;
+}
+.text5 {
+  width: 773px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 30px;
+  text-align: right;
+  font-size: 75px;
+}
+.meetTheTeam {
+  align-self: stretch;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 105px;
+  font-size: 35px;
+}

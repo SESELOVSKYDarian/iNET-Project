@@ -1,0 +1,41 @@
+.navbarChild {
+  width: 70px;
+  position: relative;
+  max-height: 100%;
+  object-fit: cover;
+}
+.features {
+  position: relative;
+}
+.features a {
+  text-decoration: none;
+  color: #fff;
+  transition: color 0.3s ease;
+}
+
+.features a:hover {
+  color: #00b3ff;
+}
+
+.featuresParent {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 5.1rem;
+}
+.vectorIcon {
+  width: 45px;
+  position: relative;
+  max-height: 100%;
+  display: none;
+}
+.navbar {
+  font-size: 1.3rem;
+  align-self: stretch;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 26rem;
+}
