@@ -31,11 +31,17 @@
   display: none;
 }
 .navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000; /* para asegurarte de que quede por encima del resto del contenido */
+  background: linear-gradient(180deg, #00121ae9 50%, #01141c00);
   font-size: 1.3rem;
-  align-self: stretch;
   display: flex;
   flex-direction: row;
   align-items: center;
   justify-content: center;
   gap: 26rem;
+  padding: 3rem 0;
 }

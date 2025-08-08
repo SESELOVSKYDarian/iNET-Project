@@ -4,7 +4,7 @@ import { Telescope } from "lucide-react";
 
 const HeaderSection = () => {
   return (
-    <div className={styles.header}>
+    <div id="home" className={styles.header}>
       <div className={styles.hero}>
         <img
           className={styles.imagenient1Icon}
@@ -27,8 +27,10 @@ const HeaderSection = () => {
             iNET helps your business grow, online and offline.
           </div>
           <div className={styles.explore}>
-            <div className={styles.inetPc}>Explore</div>
-            <Telescope className={styles.vectorIcon1} strokeWidth={2} />
+            <a href="#our-work">
+              <div className={styles.inetPc}>Explore</div>
+              <Telescope className={styles.vectorIcon1} strokeWidth={2} />
+            </a>
           </div>
         </div>
       </div>

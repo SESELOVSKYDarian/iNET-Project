@@ -67,15 +67,16 @@
 .meetTheTeamContainer {
   align-self: stretch;
   position: relative;
-  line-height: 85px;
+  line-height: 8px;
   background: linear-gradient(
     180deg,
     #fff 32.69%,
-    rgba(159, 159, 159, 0.79) 82.69%,
+    rgba(169, 203, 207, 0.63) 82.69%,
     rgba(33, 33, 33, 0)
   );
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
+  font-size: 3rem;
 }
 .personIcon {
   width: 26px;

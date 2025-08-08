@@ -11,10 +11,15 @@
 
 .features2 {
   margin: 0;
-  background: linear-gradient(180deg, #fff 63.94%, rgba(0, 0, 0, 0));
+  background: linear-gradient(
+    180deg,
+    #fff 32.69%,
+    rgba(169, 203, 207, 0.63) 82.69%,
+    rgba(33, 33, 33, 0)
+  );
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
-  font-size: 2.8rem;
+  font-size: 3rem;
   text-align: center;
 }
 

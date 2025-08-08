@@ -5,11 +5,13 @@ import { ArrowRight } from "lucide-react";
 const NavbarSection = () => {
   return (
     <div className={styles.navbar}>
-      <img
-        className={styles.navbarChild}
-        alt="iNET Logo"
-        src="/iNetContentLogo.png"
-      />
+      <a href="#home">
+        <img
+          className={styles.navbarChild}
+          alt="iNET Logo"
+          src="/iNetContentLogo.png"
+        />
+      </a>
       <div className={styles.featuresParent}>
         <div className={styles.features}>
           <a href="#features">Features</a>

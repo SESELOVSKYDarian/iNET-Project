@@ -1,5 +1,6 @@
 import React from "react";
 import styles from "./PortfolioSection.module.css";
+import { Telescope } from "lucide-react";
 
 const PortfolioSection = () => {
   return (
@@ -16,12 +17,19 @@ const PortfolioSection = () => {
       </div>
       <div className={styles.textParent}>
         <div className={styles.mailParent}>
-          <img className={styles.vectorIcon2} alt="" src="/Vector.svg" />
-          <div className={styles.inetPc}>Explore client stories</div>
+          <div className={styles.exploreClientStories}>
+            <Telescope
+              className={styles.vectorIcon1}
+              size={40}
+              strokeWidth={2}
+            />
+            <p>Explore client stories</p>
+          </div>
         </div>
         <div className={styles.logos}>
           <div className={styles.ietilelogo1Parent}>
             <img
+              id="BCTileLogo"
               className={styles.ietilelogo1Icon}
               alt="BCTileLogo"
               src="/assets/logos-web-design/BCTileLogo.png"
