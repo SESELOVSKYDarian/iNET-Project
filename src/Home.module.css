@@ -2,6 +2,15 @@
 body {
   margin: 0;
   line-height: normal;
+  background: linear-gradient(
+    180deg,
+    #00121a 0.96%,
+    #0a2732 11.54%,
+    #005070 22.6%,
+    rgba(0, 50, 70, 0.76) 35.58%,
+    #00384f 62.02%,
+    #00121a 88.46%
+  );
 }
 html {
   scroll-behavior: smooth;
@@ -19,7 +28,7 @@ html {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 1rem;
+  gap: 3rem;
 }
 .home {
   position: relative;

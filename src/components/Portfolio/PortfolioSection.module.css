@@ -25,7 +25,7 @@
 }
 
 .seeOurWorkInActionParent {
-  width: 70%;
+  width: 107%;
   display: flex;
   flex-direction: row;
   align-items: center;
@@ -34,11 +34,10 @@
   flex-wrap: wrap;
 }
 
-/* Box con efecto glass y margen lateral */
+/* Caja de glassmorphism */
 .textParent {
-  max-width: 1160px;
-  width: 100%;
-  margin: 0 auto;
+  width: 103%;
+  margin: 0;
   border-radius: 30px;
   background: rgba(0, 98, 137, 0.35);
   backdrop-filter: blur(15px);
@@ -62,7 +61,7 @@
   padding: 0 2rem;
 }
 
-/* Logos más chicos */
+/* Logos */
 .ietilelogo1Icon,
 .wsctilelogo1Icon,
 .orangeshoetilelogo1Icon {
@@ -80,14 +79,6 @@
   gap: 1rem;
 }
 
-.logos img {
-  transition: all ease 0.3s;
-}
-
-.logos img:hover {
-  transform: scale(1.1);
-}
-
 .logos {
   display: flex;
   flex-direction: column;
@@ -100,11 +91,56 @@
   flex-direction: column;
   align-items: center;
   justify-content: flex-start;
-  gap: 20px;
+  gap: 2rem;
   padding: 20px;
 }
 
-/* Móvil: el texto de la derecha pasa abajo */
+/* Hover del logo */
+.logoWrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.logoWrapper img {
+  transition: transform 0.3s ease;
+}
+
+.logoWrapper:hover img {
+  transform: scale(1.1);
+}
+
+/* Caja de previsualización con glass */
+.previewBox {
+  position: absolute;
+  top: -180px; /* Menos separación */
+  left: 50%;
+  transform: translateX(-50%);
+  width: 450px; /* Más grande */
+  border-radius: 15px;
+  overflow: hidden;
+  background: rgba(0, 98, 137, 0.6);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  z-index: 10;
+}
+
+.previewBox img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.logoWrapper:hover .previewBox {
+  opacity: 1;
+  transform: translateX(-50%) translateY(-5px);
+}
+
+/* Responsive */
 @media (max-width: 768px) {
   .seeOurWorkInActionParent {
     flex-direction: column;
@@ -114,5 +150,10 @@
 
   .weveHelpedDentists {
     text-align: center;
+  }
+
+  .previewBox {
+    top: -140px;
+    width: 320px;
   }
 }

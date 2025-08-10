@@ -1,52 +1,105 @@
 import React from "react";
 import styles from "./FooterSection.module.css";
+import {
+  MapPin,
+  Phone,
+  Mail,
+  Facebook,
+  Instagram,
+  Linkedin,
+  Youtube,
+} from "lucide-react";
 
 const FooterSection = () => {
   return (
-    <div className={styles.foooter}>
-      <img className={styles.foooterChild} alt="" src="/Rectangle 1.png" />
-      <div className={styles.quickLinksParent}>
-        <b className={styles.quickLinks}>Quick Links</b>
-        <div className={styles.homeParent}>
-          <div className={styles.getAFree}>Home</div>
-          <div className={styles.getAFree}>Features</div>
-          <div className={styles.getAFree}>Our Work</div>
-          <div className={styles.getAFree}>Join the team</div>
-          <div className={styles.getAFree}>Get a Free Quote</div>
+    <footer className={styles.footer}>
+      <img className={styles.logo} alt="iNET logo" src="/iNET.svg" />
+      <div className={styles.allSections}>
+        <div className={styles.section}>
+          <b className={styles.title}>Quick Links</b>
+          <div className={styles.linkList}>
+            <a href="#home">Home</a>
+            <a href="#features">Features</a>
+            <a href="#our-work">Our Work</a>
+            <a href="#team">Join the Team</a>
+            <a href="#pricing">Get a Free Quote</a>
+          </div>
         </div>
-      </div>
-      <div className={styles.whatWeDoParent}>
-        <b className={styles.quickLinks}>What We Do</b>
-        <div className={styles.homeParent}>
-          <div className={styles.getAFree}>Web Design & Development</div>
-          <div className={styles.getAFree}>SEO Optimization</div>
-          <div className={styles.getAFree}>IT Support & PC Repair</div>
-          <div className={styles.getAFree}>Branding & Logo Design</div>
-          <div className={styles.getAFree}>Video Production & Radio Ads</div>
+
+        <div className={styles.section}>
+          <b className={styles.title}>What We Do</b>
+          <div className={styles.linkList}>
+            <div>Web Design & Development</div>
+            <div>SEO Optimization</div>
+            <div>IT Support & PC Repair</div>
+            <div>Branding & Logo Design</div>
+            <div>Video Production & Radio Ads</div>
+          </div>
         </div>
-      </div>
-      <div className={styles.contactUsParent}>
-        <b className={styles.quickLinks}>Contact Us</b>
-        <div className={styles.homeParent}>
-          <div className={styles.mapParent}>
-            <img className={styles.mapIcon} alt="" src="/Map.svg" />
-            <div className={styles.eMorelandBlvd}>
-              1430 E. Moreland Blvd, Waukesha, WI
+
+        <div className={styles.section}>
+          <b className={styles.title}>Contact Us</b>
+          <div className={styles.contactInfo}>
+            <div className={styles.contactItem}>
+              <MapPin size={18} />
+              <span>1430 E. Moreland Blvd, Waukesha, WI</span>
+            </div>
+            <div className={styles.contactItem}>
+              <Phone size={18} />
+              <span>(262) 574-9400</span>
+            </div>
+            <div className={styles.contactItem}>
+              <Mail size={18} />
+              <span>support@inet-web.com</span>
             </div>
           </div>
-          <div className={styles.mapParent}>
-            <img className={styles.phoneIcon} alt="" src="/Phone.svg" />
-            <div className={styles.writersDesignersContainer}>
-              (262) 574-9400
-            </div>
-          </div>
-          <div className={styles.mapParent}>
-            <img className={styles.phoneIcon} alt="" src="/Mail.svg" />
-            <div className={styles.supportinetWebcom}>support@inet-web.com</div>
+
+          {/* Redes Sociales */}
+          <div className={styles.socialIcons}>
+            <a
+              href="https://www.youtube.com"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <Youtube size={30} strokeWidth={1.5} />
+            </a>
+            <a
+              href="https://www.facebook.com"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <Facebook size={30} strokeWidth={1.5} />
+            </a>
+            <a
+              href="https://www.instagram.com"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <Instagram size={30} strokeWidth={1.5} />
+            </a>
+            <a
+              href="https://www.linkedin.com"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <Linkedin size={30} strokeWidth={1.5} />
+            </a>
           </div>
         </div>
       </div>
-    </div>
+
+      <div className={styles.copyright}>
+        © {new Date().getFullYear()}{" "}
+        <a
+          href="https://dardansoft.com"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          dardansoft
+        </a>
+        . All rights reserved.
+      </div>
+    </footer>
   );
 };
 

@@ -1,26 +1,39 @@
 import React from "react";
 import styles from "./TeamSection.module.css";
+import { User } from "lucide-react";
 
 const TeamSection = () => {
   return (
     <div id="team" className={styles.meetTheTeam}>
       <div className={styles.frameParent}>
-        <div className={styles.developersWrapper}>
-          <div className={styles.inetPc}>Developers</div>
+        {/* Developers */}
+        <div className={styles.circleWrapper}>
+          <div className={`${styles.circleBackground} ${styles.developers}`} />
+          <div className={styles.overlayText}>Developers</div>
         </div>
-        <div className={styles.writersDesignersWrapper}>
-          <div className={styles.writersDesignersContainer}>
-            <p className={styles.improvingTheEconomy}>Writers &</p>
-            <p className={styles.improvingTheEconomy}>Designers</p>
+
+        {/* Writers & Designers */}
+        <div className={styles.circleWrapper}>
+          <div
+            className={`${styles.circleBackground} ${styles.writersDesigners}`}
+          />
+          <div className={styles.overlayText}>
+            Writers &<br />
+            Designers
           </div>
         </div>
-        <div className={styles.computerTechniciansWrapper}>
-          <div className={styles.writersDesignersContainer}>
-            <p className={styles.improvingTheEconomy}>Computer </p>
-            <p className={styles.improvingTheEconomy}>Technicians</p>
+
+        {/* Computer Technicians */}
+        <div className={styles.circleWrapper}>
+          <div className={`${styles.circleBackground} ${styles.ct}`} />
+          <div className={styles.overlayText}>
+            Computer
+            <br />
+            Technicians
           </div>
         </div>
       </div>
+
       <div className={styles.text5}>
         <b className={styles.meetTheTeamContainer}>
           <p className={styles.improvingTheEconomy}>Meet the Team</p>
@@ -29,11 +42,11 @@ const TeamSection = () => {
         <div className={styles.buttons}>
           <div className={styles.meetTheTeam2}>
             <div className={styles.inetPc}>Meet the team</div>
-            <img className={styles.personIcon} alt="" src="/Person.svg" />
+            <User className={styles.vectorIcon1} strokeWidth={2} />
           </div>
           <div className={styles.joinTheTeam}>
             <div className={styles.inetPc}>Join the team</div>
-            <img className={styles.personIcon} alt="" src="/Person.svg" />
+            <User className={styles.vectorIcon1} strokeWidth={2} />
           </div>
         </div>
       </div>

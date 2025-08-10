@@ -15,6 +15,7 @@ const PortfolioSection = () => {
           service providers grow their traffic, leads, and revenue.
         </div>
       </div>
+
       <div className={styles.textParent}>
         <div className={styles.mailParent}>
           <div className={styles.exploreClientStories}>
@@ -26,61 +27,157 @@ const PortfolioSection = () => {
             <p>Explore client stories</p>
           </div>
         </div>
+
         <div className={styles.logos}>
           <div className={styles.ietilelogo1Parent}>
-            <img
-              id="BCTileLogo"
-              className={styles.ietilelogo1Icon}
-              alt="BCTileLogo"
-              src="/assets/logos-web-design/BCTileLogo.png"
-            />
-            <img
-              className={styles.ietilelogo1Icon}
-              alt="RAMTileLogo"
-              src="/assets/logos-web-design/RAMTileLogo.png"
-            />
-            <img
-              className={styles.ietilelogo1Icon}
-              alt="FFLogo-Tile"
-              src="/assets/logos-web-design/FFLogo-Tile.png"
-            />
-            <img
-              className={styles.ietilelogo1Icon}
-              alt="weldersLogotile"
-              src="/assets/logos-web-design/weldersLogotile.png"
-            />
-            <img
-              className={styles.ietilelogo1Icon}
-              alt="WVTileLogo"
-              src="/assets/logos-web-design/WVTileLogo.png"
-            />
+            {/* Ejemplo 1 */}
+            <div className={styles.logoWrapper}>
+              <img
+                className={styles.ietilelogo1Icon}
+                alt="BCTileLogo"
+                src="/assets/logos-web-design/BCTileLogo.png"
+              />
+              <div className={styles.previewBox}>
+                <img
+                  src="assets/previews/BCTilePreview.png"
+                  alt="Preview BCTile"
+                />
+              </div>
+            </div>
+
+            {/* Ejemplo 2 */}
+            <div className={styles.logoWrapper}>
+              <img
+                className={styles.ietilelogo1Icon}
+                alt="RAMTileLogo"
+                src="/assets/logos-web-design/RAMTileLogo.png"
+              />
+              <div className={styles.previewBox}>
+                <img
+                  src="assets/previews/RAMTilePreview.png"
+                  alt="Preview RAMTile"
+                />
+              </div>
+            </div>
+
+            {/* Ejemplo 3 */}
+            <div className={styles.logoWrapper}>
+              <img
+                className={styles.ietilelogo1Icon}
+                alt="FFLogo-Tile"
+                src="/assets/logos-web-design/FFLogo-Tile.png"
+              />
+              <div className={styles.previewBox}>
+                <img
+                  src="assets/previews/FFLogoPreview.png"
+                  alt="Preview FFLogo"
+                />
+              </div>
+            </div>
+
+            {/* Ejemplo 4 */}
+            <div className={styles.logoWrapper}>
+              <img
+                className={styles.ietilelogo1Icon}
+                alt="weldersLogotile"
+                src="/assets/logos-web-design/weldersLogotile.png"
+              />
+              <div className={styles.previewBox}>
+                <img
+                  src="assets/previews/WeldersPreview.png"
+                  alt="Preview Welders"
+                />
+              </div>
+            </div>
+
+            {/* Ejemplo 5 */}
+            <div className={styles.logoWrapper}>
+              <img
+                className={styles.ietilelogo1Icon}
+                alt="WVTileLogo"
+                src="/assets/logos-web-design/WVTileLogo.png"
+              />
+              <div className={styles.previewBox}>
+                <img
+                  src="/assets/previews/WVTilePreview.png"
+                  alt="Preview WVTile"
+                />
+              </div>
+            </div>
           </div>
+
           <div className={styles.wsctilelogo1Parent}>
-            <img
-              className={styles.wsctilelogo1Icon}
-              alt="WSCTileLogo"
-              src="/assets/logos-web-design/WSCTileLogo.png"
-            />
-            <img
-              className={styles.orangeshoetilelogo1Icon}
-              alt="OrangeShoeTileLogo"
-              src="/assets/logos-web-design/OrangeShoeTileLogo.png"
-            />
-            <img
-              className={styles.orangeshoetilelogo1Icon}
-              alt="LFTileLogo"
-              src="/assets/logos-web-design/LFTileLogo.png"
-            />
-            <img
-              className={styles.wsctilelogo1Icon}
-              alt="JosesTileLogo"
-              src="/assets/logos-web-design/JosesTileLogo.png"
-            />
-            <img
-              className={styles.orangeshoetilelogo1Icon}
-              alt="CGTileLogo"
-              src="/assets/logos-web-design/CGTileLogo.png"
-            />
+            {/* Ejemplo 6 */}
+            <div className={styles.logoWrapper}>
+              <img
+                className={styles.wsctilelogo1Icon}
+                alt="WSCTileLogo"
+                src="/assets/logos-web-design/WSCTileLogo.png"
+              />
+              <div className={styles.previewBox}>
+                <img
+                  src="assets/previews/WSCTilePreview.png"
+                  alt="Preview WSCTile"
+                />
+              </div>
+            </div>
+
+            {/* Ejemplo 7 */}
+            <div className={styles.logoWrapper}>
+              <img
+                className={styles.orangeshoetilelogo1Icon}
+                alt="OrangeShoeTileLogo"
+                src="/assets/logos-web-design/OrangeShoeTileLogo.png"
+              />
+              <div className={styles.previewBox}>
+                <img
+                  src="assets/previews/OrangeShoePreview.png"
+                  alt="Preview OrangeShoe"
+                />
+              </div>
+            </div>
+
+            {/* Ejemplo 8 */}
+            <div className={styles.logoWrapper}>
+              <img
+                className={styles.orangeshoetilelogo1Icon}
+                alt="LFTileLogo"
+                src="/assets/logos-web-design/LFTileLogo.png"
+              />
+              <div className={styles.previewBox}>
+                <img src="assets/previews/LFTilePreview.png" alt="Preview LF" />
+              </div>
+            </div>
+
+            {/* Ejemplo 9 */}
+            <div className={styles.logoWrapper}>
+              <img
+                className={styles.wsctilelogo1Icon}
+                alt="JosesTileLogo"
+                src="/assets/logos-web-design/JosesTileLogo.png"
+              />
+              <div className={styles.previewBox}>
+                <img
+                  src="assets/previews/JosesPreview.png"
+                  alt="Preview Joses"
+                />
+              </div>
+            </div>
+
+            {/* Ejemplo 10 */}
+            <div className={styles.logoWrapper}>
+              <img
+                className={styles.orangeshoetilelogo1Icon}
+                alt="CGTileLogo"
+                src="/assets/logos-web-design/CGTileLogo.png"
+              />
+              <div className={styles.previewBox}>
+                <img
+                  src="assets/previews/CGTilePreview.png"
+                  alt="Preview CGTile"
+                />
+              </div>
+            </div>
           </div>
         </div>
       </div>

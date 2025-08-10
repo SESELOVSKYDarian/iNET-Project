@@ -1,5 +1,6 @@
 import React from "react";
 import styles from "./PricingSection.module.css";
+import { Quote } from "lucide-react";
 
 const PricingSection = () => {
   return (
@@ -11,7 +12,7 @@ const PricingSection = () => {
         </b>
         <div className={styles.requestAFreeQuote}>
           <div className={styles.inetPc}>Request a Free Quote</div>
-          <img className={styles.quoteIcon} alt="" src="/quote.svg" />
+          <Quote className={styles.vectorIcon1} strokeWidth={2} />
         </div>
       </div>
       <div className={styles.everyBusinessIs}>

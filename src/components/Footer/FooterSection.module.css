@@ -1,94 +1,121 @@
-.foooterChild {
-  width: 216px;
-  position: relative;
-  max-height: 100%;
-  object-fit: cover;
-}
-.quickLinks {
-  align-self: stretch;
-  position: relative;
-  line-height: 40px;
-}
-.getAFree {
-  align-self: stretch;
-  position: relative;
-  line-height: 40px;
-  font-weight: 600;
-}
-.homeParent {
-  align-self: stretch;
+.footer {
+  width: 1360px;
   display: flex;
-  flex-direction: column;
+  flex-wrap: wrap;
+  justify-content: space-around;
   align-items: flex-start;
-  justify-content: flex-start;
-  gap: 15px;
-  font-size: 35px;
+  padding: 2rem 1rem;
   color: #b3b3b3;
-}
-.quickLinksParent {
-  width: 290px;
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  justify-content: flex-start;
-  gap: 25px;
-}
-.whatWeDoParent {
-  width: 513px;
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  justify-content: flex-start;
-  gap: 25px;
-}
-.mapIcon {
-  width: 28px;
-  position: relative;
-  max-height: 100%;
-}
-.eMorelandBlvd {
-  flex: 1;
-  position: relative;
-  line-height: 40px;
-  font-weight: 600;
-}
-.mapParent {
-  align-self: stretch;
-  display: flex;
-  flex-direction: row;
+  font-size: 1rem;
+  line-height: 1.5;
+  text-align: left;
   align-items: center;
-  justify-content: flex-start;
-  gap: 20px;
 }
-.phoneIcon {
-  width: 35px;
-  position: relative;
-  max-height: 100%;
-}
-.supportinetWebcom {
-  width: 375px;
-  position: relative;
-  line-height: 40px;
-  font-weight: 600;
+
+.allSections {
   display: flex;
-  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8rem;
+}
+
+.logo {
+  width: 10%;
+  object-fit: contain;
   flex-shrink: 0;
 }
-.contactUsParent {
-  width: 430px;
+
+.section {
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
-  justify-content: flex-start;
-  gap: 25px;
+  gap: 1rem;
+  min-width: 100px;
+  flex: 1;
 }
-.foooter {
-  align-self: stretch;
+
+.title {
+  color: #ffffff;
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+.linkList {
   display: flex;
-  flex-direction: row;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.linkList a {
+  text-decoration: none;
+  color: #b3b3b3;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.linkList a:hover {
+  color: #00b3ff;
+}
+
+.contactInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.contactItem {
+  display: flex;
   align-items: center;
-  justify-content: flex-start;
-  gap: 90px;
-  text-align: left;
-  font-size: 40px;
+  gap: 0.5rem;
+  color: #b3b3b3;
+}
+
+.contactItem span {
+  font-size: 0.95rem;
+}
+
+a {
+  color: inherit;
+}
+
+a:hover {
+  color: #00b3ff;
+}
+
+.copyright {
+  width: 100%;
+  text-align: center;
+  margin-top: 2rem;
+  font-size: 0.875rem;
+  color: #b3b3b3;
+}
+.socialIcons {
+  display: flex;
+  gap: 1rem;
+  margin-top: 0.3rem;
+}
+
+.socialIcons a {
+  color: #b3b3b3;
+  transition: color 0.3s ease;
+}
+
+.socialIcons a:hover {
+  color: #00b3ff;
+}
+
+@media (max-width: 768px) {
+  .footer {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .section {
+    align-items: center;
+    text-align: center;
+  }
+
+  .contactItem {
+    justify-content: center;
+  }
 }
